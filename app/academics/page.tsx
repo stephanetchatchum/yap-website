@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 export default function Academics() {
   const curricula = [
     "Cambridge International",

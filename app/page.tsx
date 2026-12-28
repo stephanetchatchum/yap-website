@@ -229,14 +229,14 @@ export default function Home() {
       {/* Promo CTA Banner */}
       <section className="bg-gold px-4 py-16 text-center">
         <div className="max-w-2xl mx-auto">
-          <span className="inline-block bg-navy text-white text-xs font-semibold uppercase tracking-wide rounded-full px-4 py-1 mb-4">
-            Limited Time
+          <span className="block text-navy text-xs font-semibold uppercase tracking-wide mb-3">
+            Loyalty is Rewarded
           </span>
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-navy mb-4">
-            Back-to-School Promotion
+            The YAP Family Plan
           </h2>
           <p className="text-navy text-lg mb-8">
-            Lock in a <span className="font-bold">10% discount</span> on ALL tuition rates when you enroll and pay or pre-pay before October 15th, 2026.
+            Lock in a <span className="font-bold">10% discount</span> on your 2nd child&apos;s tuition, <span className="font-bold">12%</span> on your 3rd, and <span className="font-bold">15%</span> on any subsequent children.
           </p>
           <a
             href="/admissions"

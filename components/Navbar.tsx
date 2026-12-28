@@ -46,7 +46,7 @@ export default function Navbar() {
 
                 {/* Nav links, desktop only */}
                 <nav className="hidden md:flex items-center gap-6 text-sm">
-                    <a href="/" className={linkClass("/")}>{t.nav.home}</a>
+                    <Link href="/" className={linkClass("/")}>{t.nav.home}</Link>
                     <a href="/about" className={linkClass("/about")}>{t.nav.about}</a>
                     <a href="/academics" className={linkClass("/academics")}>{t.nav.academics}</a>
                     <a href="/incubator" className={linkClass("/incubator")}>{t.nav.incubator}</a>
@@ -85,7 +85,7 @@ export default function Navbar() {
             {/* Mobile dropdown menu */}
             {menuOpen && (
                 <nav className="md:hidden flex flex-col gap-4 px-4 pb-6 text-sm">
-                    <a href="/" className={linkClass("/")} onClick={() => setMenuOpen(false)}>{t.nav.home}</a>
+                    <Link href="/" className={linkClass("/")} onClick={() => setMenuOpen(false)}>{t.nav.home}</Link>
                     <a href="/academics" className={linkClass("/academics")} onClick={() => setMenuOpen(false)}>{t.nav.academics}</a>
                     <a href="/incubator" className={linkClass("/incubator")} onClick={() => setMenuOpen(false)}>{t.nav.incubator}</a>
                     <a href="/pricing" className={linkClass("/pricing")} onClick={() => setMenuOpen(false)}>{t.nav.pricing}</a>

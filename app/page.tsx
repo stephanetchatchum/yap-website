@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
+import { NewYearSparkles, NewYear2027 } from "@/components/NewYearHero";
 
 export default function Home() {
   const { t } = useLanguage();
@@ -29,8 +30,10 @@ export default function Home() {
           <source src="/videos/hero.mp4" type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-navy/65"></div>
+        <NewYearSparkles />
 
         <div className="relative max-w-3xl mx-auto">
+          <NewYear2027 />
           <h1 className="font-heading text-4xl md:text-5xl font-bold mb-4">
             {t.home.heroHeadline}
           </h1>

@@ -3,6 +3,7 @@
   --color-gold: #feb60d;
   --font-heading: var(--font-heading);
   --font-body: var(--font-body);
+  --font-script: var(--font-yap-script);
 }
 
 @import "tailwindcss";
@@ -30,4 +31,81 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-body);
+}
+
+/* New Year theme */
+@keyframes newyear-rise {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.85);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes newyear-shimmer {
+  from {
+    background-position: 200% center;
+  }
+  to {
+    background-position: -200% center;
+  }
+}
+
+@keyframes newyear-pulse {
+  0%, 100% {
+    opacity: 0.55;
+    transform: translate(-50%, -50%) scale(0.95);
+  }
+  50% {
+    opacity: 0.9;
+    transform: translate(-50%, -50%) scale(1.08);
+  }
+}
+
+.newyear-rise {
+  animation: newyear-rise 1.3s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.newyear-delay {
+  animation-delay: 0.5s;
+}
+
+/* gold gradient text with a light sweeping across it */
+.newyear-gold {
+  display: inline-block;
+  padding: 0 0.15em;
+  background: linear-gradient(
+    110deg,
+    #c98a00 0%,
+    #feb60d 25%,
+    #fff6d6 45%,
+    #feb60d 55%,
+    #e9a400 75%,
+    #ffe7a3 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 18px rgba(254, 182, 13, 0.55)) drop-shadow(0 4px 2px rgba(13, 32, 64, 0.5));
+  animation: newyear-shimmer 4s linear infinite;
+}
+
+.newyear-glow {
+  background: radial-gradient(closest-side, rgba(254, 182, 13, 0.45), rgba(254, 182, 13, 0.15) 60%, transparent);
+  filter: blur(20px);
+  animation: newyear-pulse 3.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .newyear-rise,
+  .newyear-gold,
+  .newyear-glow {
+    animation: none;
+  }
 }
